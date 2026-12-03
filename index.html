@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f32">
+  <meta name="description" content="Rudram School — learn Vedic mantras with text, swara guidance and audio resources.">
+  <title>Rudram School | Subbayya Veda Patashala</title>
+  <style>
+    :root{--green:#173f32;--green2:#245b47;--gold:#b18a45;--ink:#26332d;--muted:#68736c;--cream:#f7f4eb;--paper:#fffdf8;--line:#e8e1d2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Georgia,"Noto Serif",serif}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#fffdf8ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green)}
+    .mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:25px;color:var(--gold)}
+    .brand strong{display:block;font-size:18px;letter-spacing:.03em}.brand small{display:block;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+    nav{display:flex;align-items:center;gap:24px;font:14px Arial,sans-serif}nav a{text-decoration:none;color:var(--green)}nav a:hover{color:var(--gold)}
+    select{border:1px solid var(--line);background:var(--paper);padding:10px 12px;border-radius:6px;color:var(--green)}
+    .hero{background:linear-gradient(120deg,#143b30,#235b45);color:#fff;padding:88px 0 82px;position:relative;overflow:hidden}
+    .hero:after{content:"ॐ";position:absolute;right:8%;top:8px;font-size:280px;line-height:1;color:#ffffff0b}
+    .hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;color:#e2c88f}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.1;font-weight:normal;margin:18px 0}
+    .hero p{font-size:19px;color:#e8eee9;max-width:650px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:4px;text-decoration:none;font:14px Arial,sans-serif;font-weight:bold}
+    .primary{background:#d5b36d;color:#1d342a}.secondary{border:1px solid #ffffff80;color:white}
+    section{padding:68px 0}.section-head{max-width:700px;margin-bottom:30px}.kicker{font:12px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+    h2{font-size:clamp(28px,4vw,40px);font-weight:normal;color:var(--green);line-height:1.2;margin:8px 0 12px}
+    .intro{color:var(--muted);font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--paper);border:1px solid var(--line);padding:24px;border-radius:8px}
+    .card .symbol{font-size:25px;color:var(--gold)}.card h3{font-size:21px;font-weight:normal;color:var(--green);margin:8px 0}
+    .card p{color:var(--muted);font-size:15px}.card a{color:var(--green2);font:14px Arial,sans-serif;font-weight:bold;text-decoration:none}
+    .features{background:#eee9dc}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feature{padding:20px;border-left:2px solid var(--gold)}.feature h3{color:var(--green);font-size:19px;font-weight:normal;margin:0 0 6px}
+    .languages{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.languages span{padding:8px 14px;border:1px solid var(--line);border-radius:30px;background:var(--paper);font-size:14px}
+    .cta{background:var(--green);color:white;text-align:center;padding:54px 20px}.cta h2{color:white}.cta p{color:#dce7df}
+    footer{padding:28px 0;color:var(--muted);font:13px Arial,sans-serif}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.nav{padding:12px 0;flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;gap:12px}.grid,.feature-grid{grid-template-columns:1fr}.hero{padding:66px 0}.hero:after{right:-35px;font-size:210px}section{padding:52px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="mark">ॐ</span><span><strong>Rudram School</strong><small>Subbayya Veda Patashala</small></span></a>
+  <nav aria-label="Main navigation"><a href="#about" data-en="About" data-te="పరిచయం" data-hi="परिचय" data-ta="அறிமுகம்" data-kn="ಪರಿಚಯ">About</a><a href="#learn" data-en="Learn" data-te="అభ్యసించండి" data-hi="सीखें" data-ta="கற்க" data-kn="ಕಲಿಯಿರಿ">Learn</a><a href="#method" data-en="Learning method" data-te="అభ్యసన విధానం" data-hi="सीखने की विधि" data-ta="கற்றல் முறை" data-kn="ಕಲಿಕೆಯ ವಿಧಾನ">Learning method</a></nav>
+  <label class="sr-only" for="language">Choose language</label><select id="language" aria-label="Choose language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="kn">ಕನ್ನಡ</option></select>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+  <div class="eyebrow" data-en="Preserving the Vedic tradition" data-te="వేద సంప్రదాయ పరిరక్షణ" data-hi="वैदिक परंपरा का संरक्षण" data-ta="வேத மரபைப் பாதுகாத்தல்" data-kn="ವೇದ ಪರಂಪರೆಯ ಸಂರಕ್ಷಣೆ">Preserving the Vedic tradition</div>
+  <h1 data-en="Learn. Listen. Chant with understanding." data-te="నేర్చుకోండి. వినండి. అవగాహనతో పఠించండి." data-hi="सीखें। सुनें। समझ के साथ मंत्रोच्चार करें।" data-ta="கற்கவும். கேட்கவும். புரிதலுடன் பாராயணம் செய்யவும்." data-kn="ಕಲಿಯಿರಿ. ಆಲಿಸಿ. ಅರ್ಥದೊಂದಿಗೆ ಪಠಿಸಿ.">Learn. Listen. Chant with understanding.</h1>
+  <p data-en="A public learning space for Vedic mantras, with guided text and audio resources for learners and families." data-te="వేద మంత్రాల కోసం పాఠ్య మరియు ఆడియో వనరులతో అందరికీ అందుబాటులో ఉన్న అభ్యసన వేదిక." data-hi="वैदिक मंत्रों के लिए पाठ और ऑडियो संसाधनों सहित सभी के लिए खुला अध्ययन मंच।" data-ta="வேத மந்திரங்களுக்கான உரை மற்றும் ஒலி வழிகாட்டுதலுடன் அனைவருக்கும் திறந்த கற்றல் தளம்." data-kn="ವೇದ ಮಂತ್ರಗಳ ಪಠ್ಯ ಮತ್ತು ಧ್ವನಿ ಸಂಪನ್ಮೂಲಗಳೊಂದಿಗೆ ಎಲ್ಲರಿಗೂ ಮುಕ್ತವಾದ ಕಲಿಕಾ ವೇದಿಕೆ.">A public learning space for Vedic mantras, with guided text and audio resources for learners and families.</p>
+  <div class="actions"><a class="btn primary" href="https://www.rudramschool.org/vedaTutor.html" data-en="Explore mantra library" data-te="మంత్రాల గ్రంథాలయం" data-hi="मंत्र संग्रह देखें" data-ta="மந்திரத் தொகுப்பைப் பார்க்க" data-kn="ಮಂತ್ರ ಸಂಗ್ರಹವನ್ನು ವೀಕ್ಷಿಸಿ">Explore mantra library</a><a class="btn secondary" href="#method" data-en="How learning works" data-te="అభ్యసన విధానం" data-hi="सीखने की प्रक्रिया" data-ta="கற்றல் முறை" data-kn="ಕಲಿಕೆಯ ವಿಧಾನ">How learning works</a></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker" data-en="Welcome" data-te="స్వాగతం" data-hi="स्वागत है" data-ta="வரவேற்பு" data-kn="ಸ್ವಾಗತ">Welcome</div><h2 data-en="A place to learn and preserve sacred recitation" data-te="పవిత్ర పారాయణాన్ని నేర్చుకుని పరిరక్షించే స్థలం" data-hi="पवित्र मंत्र-पाठ सीखने और संरक्षित करने का स्थान" data-ta="புனித பாராயணத்தைக் கற்று பாதுகாக்கும் இடம்" data-kn="ಪವಿತ್ರ ಪಠಣವನ್ನು ಕಲಿಯಲು ಮತ್ತು ಉಳಿಸಲು ಒಂದು ಸ್ಥಳ">A place to learn and preserve sacred recitation</h2><p class="intro" data-en="Rudram School brings together mantra texts and audio guidance in one accessible place. Explore at your own pace and revisit lessons whenever you need." data-te="రుద్రం స్కూల్ మంత్ర పాఠ్యాలను మరియు ఆడియో మార్గదర్శకత్వాన్ని ఒకే వేదికపై అందిస్తుంది. మీకు అనుకూలమైన వేగంతో అభ్యసించండి." data-hi="रुद्रम स्कूल मंत्र-पाठ और ऑडियो मार्गदर्शन को एक सुलभ स्थान पर उपलब्ध कराता है। अपनी गति से सीखें।" data-ta="ருத்ரம் பள்ளி மந்திர உரைகளையும் ஒலி வழிகாட்டுதலையும் ஒரே இடத்தில் வழங்குகிறது. உங்கள் வேகத்தில் கற்கலாம்." data-kn="ರುದ್ರಂ ಶಾಲೆಯು ಮಂತ್ರ ಪಠ್ಯ ಮತ್ತು ಧ್ವನಿ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಒದಗಿಸುತ್ತದೆ. ನಿಮ್ಮ ಅನುಕೂಲಕ್ಕೆ ತಕ್ಕಂತೆ ಕಲಿಯಿರಿ.">Rudram School brings together mantra texts and audio guidance in one accessible place. Explore at your own pace and revisit lessons whenever you need.</p></div></div></section>
+<section id="learn"><div class="wrap"><div class="section-head"><div class="kicker" data-en="Explore lessons" data-te="పాఠాలను అన్వేషించండి" data-hi="पाठ देखें" data-ta="பாடங்களை ஆராயுங்கள்" data-kn="ಪಾಠಗಳನ್ನು ಅನ್ವೇಷಿಸಿ">Explore lessons</div><h2 data-en="Begin with a mantra" data-te="ఒక మంత్రంతో ప్రారంభించండి" data-hi="एक मंत्र से शुरुआत करें" data-ta="ஒரு மந்திரத்துடன் தொடங்குங்கள்" data-kn="ಒಂದು ಮಂತ್ರದಿಂದ ಪ್ರಾರಂಭಿಸಿ">Begin with a mantra</h2><p class="intro" data-en="Choose a lesson to open the existing learning material. These links currently point to the original Rudram School website while the new site is being built." data-te="పాఠాన్ని ఎంచుకుని ప్రస్తుత అభ్యసన వనరులను తెరవండి. కొత్త వెబ్‌సైట్ నిర్మాణంలో ఉన్నందున ఈ లింకులు ప్రస్తుతం పాత వెబ్‌సైట్‌కు వెళ్తాయి." data-hi="पाठ चुनकर मौजूदा अध्ययन सामग्री खोलें। नई वेबसाइट तैयार होने तक ये लिंक मूल वेबसाइट पर जाएंगे।" data-ta="பாடத்தைத் தேர்ந்தெடுத்து தற்போதைய கற்றல் வளங்களைத் திறக்கவும். புதிய தளம் உருவாகும் வரை இவை பழைய தளத்திற்குச் செல்லும்." data-kn="ಪಾಠವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಈಗಿರುವ ಕಲಿಕಾ ವಿಷಯವನ್ನು ತೆರೆಯಿರಿ. ಹೊಸ ತಾಣ ನಿರ್ಮಾಣವಾಗುವವರೆಗೆ ಈ ಲಿಂಕ್‌ಗಳು ಹಳೆಯ ತಾಣಕ್ಕೆ ಕರೆದೊಯ್ಯುತ್ತವೆ.">Choose a lesson to open the existing learning material. These links currently point to the original Rudram School website while the new site is being built.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">ॐ</div><h3>Rudra Namakam</h3><p>Explore the Namakam lesson and its recitation resources.</p><a href="https://www.rudramschool.org/RudraNamakamGuru.html">Open lesson →</a></article>
+<article class="card"><div class="symbol">॥</div><h3>Rudra Chamakam</h3><p>Continue with the Chamakam text and audio guidance.</p><a href="https://www.rudramschool.org/RudraChamakamGuru.html">Open lesson →</a></article>
+<article class="card"><div class="symbol">ॐ</div><h3>Ganapati Suktam</h3><p>Access the Ganapati Suktam learning material.</p><a href="https://www.rudramschool.org/GanapatiSuktam.html">Open lesson →</a></article>
+<article class="card"><div class="symbol">॥</div><h3>Durga Suktam</h3><p>Study the Durga Suktam with the existing lesson resources.</p><a href="https://www.rudramschool.org/DurgaSuktam.html">Open lesson →</a></article>
+<article class="card"><div class="symbol">ॐ</div><h3>Shiva Sankalpa Suktam</h3><p>Open the Shiva Sankalpa Suktam lesson.</p><a href="https://www.rudramschool.org/ShivaSankalpaSuktam.html">Open lesson →</a></article>
+<article class="card"><div class="symbol">✧</div><h3>Full mantra library</h3><p>Browse the wider collection of available mantra lessons.</p><a href="https://www.rudramschool.org/vedaTutor.html">Browse library →</a></article>
+</div></div></section>
+<section class="features" id="method"><div class="wrap"><div class="section-head"><div class="kicker" data-en="Learning method" data-te="అభ్యసన విధానం" data-hi="सीखने की विधि" data-ta="கற்றல் முறை" data-kn="ಕಲಿಕೆಯ ವಿಧಾನ">Learning method</div><h2 data-en="Read, hear and practise" data-te="చదవండి, వినండి, అభ్యసించండి" data-hi="पढ़ें, सुनें और अभ्यास करें" data-ta="படிக்கவும், கேட்கவும், பயிற்சி செய்யவும்" data-kn="ಓದಿ, ಆಲಿಸಿ ಮತ್ತು ಅಭ್ಯಾಸ ಮಾಡಿ">Read, hear and practise</h2></div>
+<div class="feature-grid"><div class="feature"><h3>Text and swara</h3><p>Lesson pages include text display options, including normal text and swara-oriented presentation where available.</p></div><div class="feature"><h3>Audio practice</h3><p>Existing lessons offer audio practice modes such as word-by-word, line-by-line and meditative playback where available.</p></div><div class="feature"><h3>Open access</h3><p>The new website is intended to be publicly accessible. No student login or registration is required.</p></div></div>
+<div class="languages"><span>English</span><span>తెలుగు</span><span>हिन्दी</span><span>தமிழ்</span><span>ಕನ್ನಡ</span></div>
+</div></section>
+<section class="cta"><div class="wrap"><h2 data-en="Continue your learning" data-te="మీ అభ్యాసాన్ని కొనసాగించండి" data-hi="अपना अध्ययन जारी रखें" data-ta="உங்கள் கற்றலைத் தொடருங்கள்" data-kn="ನಿಮ್ಮ ಕಲಿಕೆಯನ್ನು ಮುಂದುವರಿಸಿ">Continue your learning</h2><p data-en="Visit the existing mantra library while the new website is under development." data-te="కొత్త వెబ్‌సైట్ అభివృద్ధిలో ఉండగా ప్రస్తుత మంత్రాల గ్రంథాలయాన్ని సందర్శించండి." data-hi="नई वेबसाइट के निर्माण के दौरान मौजूदा मंत्र संग्रह देखें।" data-ta="புதிய இணையதளம் உருவாகும் வரை தற்போதைய மந்திரத் தொகுப்பைப் பார்வையிடுங்கள்." data-kn="ಹೊಸ ವೆಬ್‌ಸೈಟ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿರುವಾಗ ಈಗಿರುವ ಮಂತ್ರ ಸಂಗ್ರಹವನ್ನು ನೋಡಿ.">Visit the existing mantra library while the new website is under development.</p><a class="btn primary" href="https://www.rudramschool.org/vedaTutor.html">Open mantra library</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Rudram School · Subbayya Veda Patashala</span><span>Vedic learning resources for everyone</span></div></footer>
+<script>
+const language=document.getElementById('language');
+language.addEventListener('change',()=>{const lang=language.value;document.querySelectorAll('[data-en]').forEach(el=>{const value=el.dataset[lang];if(value)el.textContent=value;});document.documentElement.lang=lang;});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
